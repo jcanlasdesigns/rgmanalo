@@ -365,31 +365,11 @@
     document.addEventListener('DOMContentLoaded', function() {
 
       // ===== PROJECT DATA =====
+      // Sorted by number of equipment items (most to least).
       const projects = [
+        // 10 items
         {
           id: 1,
-          title: 'University of Adamson',
-          location: 'Lipa City, Batangas',
-          image: 'images/projects/adamson.jpg',
-          additional: false,
-          equipment: [
-            'Shoring Jack 3.4 meters s40'
-          ]
-        },
-        {
-          id: 2,
-          title: 'Angeles City',
-          location: 'Pampanga',
-          image: 'images/projects/angeles.jpg',
-          additional: false,
-          equipment: [
-            'Shoring Jack 3.4 meters s40',
-            'GI Pipe 3 meters s20',
-            'Swivel Clamp'
-          ]
-        },
-        {
-          id: 3,
           title: 'Lipa City',
           location: 'Batangas',
           image: 'images/projects/lipa.jpg',
@@ -407,8 +387,251 @@
             'Swivel Clamp'
           ]
         },
+        // 7 items
+        {
+          id: 2,
+          title: 'MC Donald Laoag City',
+          location: 'Laoag City, Ilocos Norte',
+          image: 'images/projects/mcdonaldlaoag.jpg',
+          additional: false,
+          equipment: [
+            'Scaffolding 1.7',
+            'Scaffolding 1.2',
+            'Scaffolding .90',
+            'Shoring Jack 3.8m',
+            'U Head .60',
+            'Base Jack .60'
+          ]
+        },
+        // 7 items
+        {
+          id: 3,
+          title: 'UERM Medical City',
+          location: 'Quezon City',
+          image: 'images/projects/uerm.jpg',
+          additional: false,
+          equipment: [
+            'GI Pipe 1m s40',
+            'GI Pipe 2m s40',
+            'GI Pipe 3m s40',
+            'GI Pipe 6m s40',
+            'Catwalk',
+            'Base Jack',
+            'Fixed Clamp'
+          ]
+        },
+        // 6 items
         {
           id: 4,
+          title: 'The Residences',
+          location: 'Angeles City, Pampanga',
+          image: 'images/projects/theresidences.jpg',
+          additional: false,
+          equipment: [
+            'Aluma Beam 1.5m',
+            'Aluma Beam 2m',
+            'Scaffolding 1.7',
+            'Shoring Jack',
+            'U Head',
+            'Base Jack'
+          ]
+        },
+        // 7 items
+        {
+          id: 5,
+          title: 'Morong',
+          location: 'Bataan',
+          image: 'images/projects/morong.jpg',
+          additional: false,
+          equipment: [
+            'Scaffolding 1.2 s40',
+            'Shoring Jack 3.8m',
+            'Base Jack',
+            'U Head',
+            'GI Pipe 6m',
+            'Swivel Clamp',
+            'Fixed Clamp'
+          ]
+        },
+        // 6 items
+        {
+          id: 6,
+          title: 'Philippine Arena',
+          location: 'Bulacan',
+          image: 'images/projects/pharena.jpg',
+          additional: false,
+          equipment: [
+            'Scaffolding 1.7',
+            'U Head',
+            'Base Jack',
+            'GI Pipe 2m',
+            'GI Pipe 3m',
+            'GI Pipe 4m'
+          ]
+        },
+        // 6 items
+        {
+          id: 7,
+          title: 'Advance Energy Solution',
+          location: 'Sta. Rosa, Laguna',
+          image: 'images/projects/advanceenergy.jpg',
+          additional: false,
+          equipment: [
+            'Scaffolding',
+            'Catwalk',
+            'Scaffolding Ladder',
+            'GI Pipe s40 6m',
+            'Base Jack',
+            'Swivel Clamp'
+          ]
+        },
+        // 5 items
+        {
+          id: 8,
+          title: 'NIDEC',
+          location: 'Biñan, Laguna',
+          image: 'images/projects/nidec.jpg',
+          additional: false,
+          equipment: [
+            'Scaffolding',
+            'Catwalk',
+            'Base Jack',
+            'GI Pipe 6m',
+            'Swivel Clamp'
+          ]
+        },
+        // 4 items
+        {
+          id: 9,
+          title: 'Lemery',
+          location: 'Batangas',
+          image: 'images/projects/lemery.jpg',
+          additional: false,
+          equipment: [
+            'Scaffolding 1.7 s40',
+            'Catwalk',
+            'GI Pipe 6m s40',
+            'Swivel Clamp'
+          ]
+        },
+        // 4 items
+        {
+          id: 10,
+          title: 'Valenzuela City',
+          location: 'Valenzuela City',
+          image: 'images/projects/valenzuela.jpg',
+          additional: false,
+          equipment: [
+            'Scaffolding 1.2 s40',
+            'GI Pipe 1.5m',
+            'GI Pipe 4m',
+            'Catwalk'
+          ]
+        },
+        // 3 items
+        {
+          id: 11,
+          title: 'Angeles City',
+          location: 'Pampanga',
+          image: 'images/projects/angeles.jpg',
+          additional: false,
+          equipment: [
+            'Shoring Jack 3.4 meters s40',
+            'GI Pipe 3 meters s20',
+            'Swivel Clamp'
+          ]
+        },
+        // 4 items
+        {
+          id: 12,
+          title: 'Boso Boso',
+          location: 'Antipolo City',
+          image: 'images/projects/bosoboso.jpg',
+          additional: false,
+          equipment: [
+            'Aluma Beam 1.5m',
+            'Aluma Beam 2m',
+            'Aluma Beam 3m',
+            'Aluma Beam 6m'
+          ]
+        },
+        // 3 items
+        {
+          id: 13,
+          title: 'The Infinity',
+          location: 'Angeles City, Pampanga',
+          image: 'images/projects/infinity.jpg',
+          additional: false,
+          equipment: [
+            'Scaffolding',
+            'U Head',
+            'Base Jack'
+          ]
+        },
+        // 2 items
+        {
+          id: 14,
+          title: 'Alviera',
+          location: 'Porac, Pampanga',
+          image: 'images/projects/alviera.jpg',
+          additional: false,
+          equipment: [
+            'Shoring Jack 4 meters s40',
+            'GI Pipe 3 meters s40'
+          ]
+        },
+        // 2 items
+        {
+          id: 15,
+          title: 'Capas',
+          location: 'Tarlac',
+          image: 'images/projects/capas.jpg',
+          additional: false,
+          equipment: [
+            'Scaffolding 1.7 s40',
+            'U Head'
+          ]
+        },
+        // 2 items
+        {
+          id: 16,
+          title: 'Mariveles',
+          location: 'Bataan',
+          image: 'images/projects/mariveles.jpg',
+          additional: false,
+          equipment: [
+            'Scaffolding 1.7',
+            'Catwalk'
+          ]
+        },
+        // 3 items
+        {
+          id: 17,
+          title: 'Adamson University',
+          location: 'Manila',
+          image: 'images/projects/adamsonuniversity.jpg',
+          additional: false,
+          equipment: [
+            'Scaffolding',
+            'Catwalk',
+            'Scaffolding Ladder'
+          ]
+        },
+        // 2 items
+        {
+          id: 18,
+          title: 'Limay',
+          location: 'Bataan',
+          image: 'images/projects/limaybataan.jpg',
+          additional: false,
+          equipment: [
+            'Steel Planks 3 Meters',
+            'Catwalk'
+          ]
+        },
+        // 2 items
+        {
+          id: 19,
           title: 'Unilab',
           location: 'Biñan, Laguna',
           image: 'images/projects/laguna.jpg',
@@ -418,8 +641,9 @@
             'U Head .60'
           ]
         },
+        // 3 items
         {
-          id: 5,
+          id: 20,
           title: 'Brgy. Pinagbuhatan',
           location: 'Pasig City',
           image: 'images/projects/pasig.jpg',
@@ -430,16 +654,70 @@
             'Steel Planks 3 Meters'
           ]
         },
+        // 1 item
         {
-          id: 6,
-          title: 'Limay',
-          location: 'Bataan',
-          image: 'images/projects/bataan.jpg',
-          additional: true,
+          id: 21,
+          title: 'BYD',
+          location: 'Mandaluyong',
+          image: 'images/projects/bydmandaluyong.jpg',
+          additional: false,
           equipment: [
-            'Catwalk 1.8m × .40cm',
-            'GI Pipe 2 meters s40',
-            'GI Pipe 3 meters s40'
+            'Scaffolding 1.7'
+          ]
+        },
+        // 1 item
+        {
+          id: 22,
+          title: 'DHvS',
+          location: 'Pampanga',
+          image: 'images/projects/dhvs.jpg',
+          additional: false,
+          equipment: [
+            'Shoring Jack 3.8m'
+          ]
+        },
+        // 1 item
+        {
+          id: 23,
+          title: 'San Fernando',
+          location: 'Pampanga',
+          image: 'images/projects/sfpampanga.jpg',
+          additional: false,
+          equipment: [
+            'Shoring Jack 3.4m'
+          ]
+        },
+        // 1 item
+        {
+          id: 24,
+          title: 'Wilcon',
+          location: 'Baguio City',
+          image: 'images/projects/wilconbaguio.jpg',
+          additional: false,
+          equipment: [
+            'Scaffolding 1.7 s40'
+          ]
+        },
+        // 1 item
+        {
+          id: 25,
+          title: 'Manila',
+          location: 'Manila',
+          image: 'images/projects/manila.jpg',
+          additional: false,
+          equipment: [
+            'Catwalk'
+          ]
+        },
+        // 1 item
+        {
+          id: 26,
+          title: 'Muntinlupa City',
+          location: 'Muntinlupa City',
+          image: 'images/projects/muntinlupa.jpg',
+          additional: false,
+          equipment: [
+            'Scaffolding 1.2 s40'
           ]
         }
       ];
